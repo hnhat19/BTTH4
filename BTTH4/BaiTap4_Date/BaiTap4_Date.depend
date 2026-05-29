@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1779779553 source:e:\uit\hk2\oop\th\btth4\baitap4_date\date.cpp
+	"Date.h"
+	<iostream>
+	<iomanip>
+
+1779779553 e:\uit\hk2\oop\th\btth4\baitap4_date\date.h
+	<iostream>
+
+1779779780 source:e:\uit\hk2\oop\th\btth4\baitap4_date\main.cpp
+	"Date.h"
+	<iostream>
+

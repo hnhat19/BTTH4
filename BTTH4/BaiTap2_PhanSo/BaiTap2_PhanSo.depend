@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1779679618 source:e:\uit\hk2\oop\th\btth4\baitap2_phanso\main.cpp
+	<iostream>
+	"PhanSo.h"
+
+1779679618 e:\uit\hk2\oop\th\btth4\baitap2_phanso\phanso.h
+	<iostream>
+
+1779680249 source:e:\uit\hk2\oop\th\btth4\baitap2_phanso\phanso.cpp
+	"PhanSo.h"
+	<iostream>
+	<math.h>
+

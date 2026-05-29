@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1779771507 source:e:\uit\hk2\oop\th\btth4\baitap3_time\time.cpp
+	"Time.h"
+	<iostream>
+	<iomanip>
+
+1780067435 e:\uit\hk2\oop\th\btth4\baitap3_time\time.h
+	<iostream>
+
+1779772135 source:e:\uit\hk2\oop\th\btth4\baitap3_time\main.cpp
+	"Time.h"
+	<iostream>
+

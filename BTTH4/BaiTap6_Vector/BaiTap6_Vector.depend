@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1779812548 source:e:\uit\hk2\oop\th\btth4\baitap6_vector\main.cpp
+	"Vector.h"
+	<iostream>
+
+1779812503 e:\uit\hk2\oop\th\btth4\baitap6_vector\vector.h
+	<iostream>
+
+1779813118 source:e:\uit\hk2\oop\th\btth4\baitap6_vector\vector.cpp
+	"Vector.h"
+	<iostream>
+

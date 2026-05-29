@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1779863401 source:e:\uit\hk2\oop\th\btth4\baitap7_matrix\main.cpp
+	"Matrix.h"
+	"Vector.h"
+	<iostream>
+
+1779862867 e:\uit\hk2\oop\th\btth4\baitap7_matrix\matrix.h
+	<iostream>
+
+1779862867 e:\uit\hk2\oop\th\btth4\baitap7_matrix\vector.h
+	<iostream>
+
+1779861912 source:e:\uit\hk2\oop\th\btth4\baitap7_matrix\vector.cpp
+	"Vector.h"
+	"Matrix.h"
+	<iostream>
+
+1779863223 source:e:\uit\hk2\oop\th\btth4\baitap7_matrix\matrix.cpp
+	"Matrix.h"
+	"Vector.h"
+	<iostream>
+

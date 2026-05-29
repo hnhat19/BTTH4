@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1779986848 source:e:\uit\hk2\oop\th\btth4\baitap3_sinhvien\main.cpp
+	"SinhVien.h"
+	<iostream>
+	<vector>
+	<string>
+
+1779986848 source:e:\uit\hk2\oop\th\btth4\baitap3_sinhvien\sinhvien.cpp
+	"SinhVien.h"
+	<iostream>
+	<string>
+	<vector>
+
+1779986257 e:\uit\hk2\oop\th\btth4\baitap3_sinhvien\sinhvien.h
+	<iostream>
+	<string>
+

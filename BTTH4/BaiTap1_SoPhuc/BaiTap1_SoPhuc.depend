@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1779762618 source:e:\uit\hk2\oop\th\btth4\baitap1_sophuc\main.cpp
+	<iostream>
+	"SoPhuc.h"
+
+1779763150 e:\uit\hk2\oop\th\btth4\baitap1_sophuc\sophuc.h
+	<iostream>
+

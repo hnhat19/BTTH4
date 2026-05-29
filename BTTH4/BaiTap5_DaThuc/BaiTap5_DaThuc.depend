@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1779783460 source:e:\uit\hk2\oop\th\btth4\baitap5_dathuc\main.cpp
+	"DaThuc.h"
+	<iostream>
+
+1779783460 e:\uit\hk2\oop\th\btth4\baitap5_dathuc\dathuc.h
+	<iostream>
+
+1779783496 source:e:\uit\hk2\oop\th\btth4\baitap5_dathuc\dathuc.cpp
+	"DaThuc.h"
+	<iostream>
+	<math.h>
+
